@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Food Combos</h1>
+    <input type="text" id="firstFood" placeholder="Enter food">
+    <p>and</p>
+    <input type="text" id="secondFood" placeholder="Enter food">
+    <button onclick="checkFood()">Check food</button>
+    <p id="appearText"></p>
+</body>
+
+<script>
+    function checkFood() {
+    let food1 = document.getElementById('firstFood').value;
+    let food2 = document.getElementById('secondFood').value;
+
+    if (food1 == '' || food2 == '') {
+        appearText.innerHTML = ('Enter Food')
+        alert('Enter Food');
+    } else if (food1 == 'rice' && food2 == 'beans') {
+        alert('Delicious combo: ' + food1 + ' and ' + food2);
+    }
+    else {
+        alert
+    }
+}
+    // function checkFood() {
+    // let food1 = ('firstFood.innerHTML')
+    // let food2 = ('secondFood.innerHTML')
+
+    //     if (food1 == '' || food2 == '') {
+    //     alert('Enter Food');
+    // }
+    // }
+    
+</script>
+</html>
